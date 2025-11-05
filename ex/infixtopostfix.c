@@ -13,7 +13,8 @@ ALGORITHM
 2. Scan the infix expression from left to right. 
 3. For each symbol in the infix expression: 
     o If the symbol is an operand (letter or number), add it to the postfix expression. 
-    o If the symbol is (, push it onto the stack. o If the symbol is ): 
+    o If the symbol is (, push it onto the stack. 
+    o If the symbol is ): 
          Pop from the stack and append to the postfix expression until a ( is encountered.  Pop and discard the (. 
     o If the symbol is an operator (+, -, *, /, ^): 
          While the stack is not empty, and the top of the stack has higher or equal precedence than the current operator: 

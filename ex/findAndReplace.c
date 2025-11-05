@@ -29,7 +29,7 @@ void findAndReplace(char *sentence, char *find, char *replace){
 
     while(*ptr != '\0'){
         // if substring matches the word to find
-        if(strncmp(ptr,find,findlen)==0){   // strncmp (word,findingword,upto how many characters scan)
+        if(strncmp(ptr,find,findlen)==0){   // strncmp (char of word,findingword,upto how many characters scan)
             strcat(result,replace);            // strcat -- // add replacement word
             ptr+=findlen;                    // move pointer forward by length of find
         }else{

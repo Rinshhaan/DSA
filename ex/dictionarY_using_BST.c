@@ -15,7 +15,7 @@ ALGORITHM:
 
 */
 
-// 4 functions : struc node *createnode,struct node *inser,void search,void display
+// 4 functions : struc node *createnode,struct node *insert,void search,void display
 
 struct node{
     char word[50];
